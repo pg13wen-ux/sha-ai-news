@@ -1,0 +1,132 @@
+{
+  "hero": {
+    "title": "欢迎回来，今天继续提升带货效率",
+    "subtitle": "聚焦图文带货、短视频带货与服饰选品",
+    "primaryAction": "生成带货内容",
+    "secondaryAction": "查看今日爆款"
+  },
+  "metrics": [
+    {
+      "title": "今日生成内容",
+      "value": "128",
+      "change": "较昨日 +18%",
+      "tone": "green"
+    },
+    {
+      "title": "爆款拆解次数",
+      "value": "36",
+      "change": "近 7 日 +12%",
+      "tone": "blue"
+    },
+    {
+      "title": "选品收藏",
+      "value": "24",
+      "change": "新增 +6",
+      "tone": "amber"
+    },
+    {
+      "title": "剩余 AI 额度",
+      "value": "860",
+      "change": "本月可用",
+      "tone": "slate"
+    }
+  ],
+  "tracks": [
+    {
+      "name": "女装",
+      "heat": 94,
+      "contentAdvice": "小个子显高、通勤松弛感、梨形身材遮胯",
+      "reason": "图文转化稳定，搭配场景容易制造收藏与评论",
+      "featured": true
+    },
+    {
+      "name": "男装",
+      "heat": 89,
+      "contentAdvice": "Clean Fit、通勤衬衫、上身前后对比",
+      "reason": "短视频种草效率高，前后对比更容易放大购买理由",
+      "featured": true
+    },
+    {
+      "name": "美妆",
+      "heat": 82,
+      "contentAdvice": "素颜通勤、懒人底妆、真实肤感测试",
+      "reason": "低门槛内容容易批量生产，适合图文测评模板",
+      "featured": false
+    },
+    {
+      "name": "家居",
+      "heat": 76,
+      "contentAdvice": "收纳改造、租房好物、桌面整洁",
+      "reason": "前后变化明确，适合做场景对比和清单式图文",
+      "featured": false
+    },
+    {
+      "name": "数码",
+      "heat": 71,
+      "contentAdvice": "通勤效率、学生党配置、轻办公桌搭",
+      "reason": "客单价更高，需要突出使用场景和决策理由",
+      "featured": false
+    }
+  ],
+  "products": [
+    {
+      "name": "女装高腰阔腿裤",
+      "category": "女装",
+      "price": "¥89",
+      "commission": "28%",
+      "heatScore": 96,
+      "format": "图文 / 短视频"
+    },
+    {
+      "name": "男装 Clean Fit 衬衫",
+      "category": "男装",
+      "price": "¥129",
+      "commission": "24%",
+      "heatScore": 91,
+      "format": "短视频"
+    },
+    {
+      "name": "美妆素颜霜",
+      "category": "美妆",
+      "price": "¥69",
+      "commission": "32%",
+      "heatScore": 86,
+      "format": "图文 / 短视频"
+    },
+    {
+      "name": "家居收纳盒",
+      "category": "家居",
+      "price": "¥39",
+      "commission": "20%",
+      "heatScore": 78,
+      "format": "图文"
+    }
+  ],
+  "taskStatuses": [
+    {
+      "label": "排队中",
+      "count": 8,
+      "percent": 20
+    },
+    {
+      "label": "生成中",
+      "count": 5,
+      "percent": 12
+    },
+    {
+      "label": "已完成",
+      "count": 124,
+      "percent": 62
+    },
+    {
+      "label": "失败",
+      "count": 2,
+      "percent": 6
+    }
+  ],
+  "operationTips": [
+    "女装图文近期更适合小个子穿搭主题",
+    "男装短视频建议突出上身前后对比",
+    "高佣商品不要只看佣金，要看内容适配度"
+  ]
+}

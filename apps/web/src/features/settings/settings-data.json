@@ -1,0 +1,109 @@
+{
+  "tabs": [
+    { "id": "account", "label": "账号设置" },
+    { "id": "team", "label": "团队设置" },
+    { "id": "ai", "label": "AI偏好" },
+    { "id": "content", "label": "内容偏好" },
+    { "id": "security", "label": "安全设置" }
+  ],
+  "account": {
+    "nickname": "带货运营Dora",
+    "email": "dora@example.com",
+    "phone": "138 0000 2026",
+    "companyName": "抖货AI增长小队",
+    "currentPlan": "Pro"
+  },
+  "team": {
+    "members": [
+      {
+        "name": "Dora Chen",
+        "email": "dora@example.com",
+        "role": "管理员",
+        "status": "在线",
+        "lastLogin": "2026-05-22 09:42"
+      },
+      {
+        "name": "林小溪",
+        "email": "xiaoxi@example.com",
+        "role": "运营",
+        "status": "已加入",
+        "lastLogin": "2026-05-21 18:16"
+      },
+      {
+        "name": "周一诺",
+        "email": "yinuo@example.com",
+        "role": "内容编辑",
+        "status": "已加入",
+        "lastLogin": "2026-05-20 14:08"
+      },
+      {
+        "name": "王予安",
+        "email": "yuan@example.com",
+        "role": "只读成员",
+        "status": "待激活",
+        "lastLogin": "尚未登录"
+      }
+    ],
+    "roles": ["管理员", "运营", "内容编辑", "只读成员"]
+  },
+  "aiPreferences": {
+    "models": ["GPT", "Claude", "Qwen"],
+    "defaultModel": "GPT",
+    "languages": ["中文"],
+    "defaultLanguage": "中文",
+    "contentTypes": ["图文", "短视频"],
+    "defaultContentType": "短视频",
+    "ctaStrengths": ["弱", "中", "强"],
+    "defaultCtaStrength": "中",
+    "complianceReminder": true,
+    "structureMigrationReminder": true
+  },
+  "contentPreferences": {
+    "industries": ["女装", "男装", "美妆", "家居", "数码"],
+    "defaultIndustry": "女装",
+    "styles": ["Clean Fit", "通勤", "韩系", "辣妹", "极简", "Cityboy"],
+    "defaultStyle": "通勤",
+    "personas": ["穿搭博主", "上班族", "省钱党", "宝妈"],
+    "defaultPersona": "穿搭博主",
+    "outputCounts": [1, 3, 5, 10],
+    "defaultOutputCount": 3
+  },
+  "security": {
+    "loginPassword": "已设置",
+    "twoFactor": "未开启",
+    "recentDevices": [
+      {
+        "device": "Chrome / Windows",
+        "location": "上海",
+        "time": "2026-05-22 09:42",
+        "status": "当前设备"
+      },
+      {
+        "device": "Safari / iPhone",
+        "location": "杭州",
+        "time": "2026-05-20 21:18",
+        "status": "已验证"
+      },
+      {
+        "device": "Edge / Windows",
+        "location": "北京",
+        "time": "2026-05-18 10:05",
+        "status": "已验证"
+      }
+    ],
+    "apiKeys": [
+      {
+        "name": "内容工厂自动化",
+        "maskedKey": "dhai_****_8K3P",
+        "createdAt": "2026-05-12",
+        "lastUsed": "2026-05-21"
+      },
+      {
+        "name": "素材同步脚本",
+        "maskedKey": "dhai_****_2Q9M",
+        "createdAt": "2026-04-28",
+        "lastUsed": "2026-05-19"
+      }
+    ]
+  }
+}

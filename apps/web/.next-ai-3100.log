@@ -1,0 +1,10 @@
+  ▲ Next.js 14.2.16
+  - Local:        http://localhost:3100
+  - Network:      http://0.0.0.0:3100
+
+ ✓ Starting...
+ ✓ Ready in 2.4s
+ ○ Compiling /content-factory ...
+ ✓ Compiled /content-factory in 5s (777 modules)
+ GET /content-factory 200 in 5394ms
+[?25h

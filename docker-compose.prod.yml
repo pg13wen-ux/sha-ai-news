@@ -1,0 +1,128 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: apps/web/Dockerfile
+    environment:
+      NODE_ENV: production
+    ports:
+      - "127.0.0.1:${WEB_PORT:-3000}:3000"
+    restart: unless-stopped
+    depends_on:
+      api:
+        condition: service_started
+
+  api:
+    build:
+      context: ./apps/api
+    env_file:
+      - path: prod.env
+        required: false
+    environment:
+      APP_ENV: ${APP_ENV:-production}
+      ENV: ${ENV:-production}
+      FRONTEND_ORIGIN: ${FRONTEND_ORIGIN:-}
+      DATABASE_URL: ${DATABASE_URL:-}
+      REDIS_URL: ${REDIS_URL:-}
+      CELERY_BROKER_URL: ${CELERY_BROKER_URL:-redis://redis:6379/1}
+      CELERY_RESULT_BACKEND: ${CELERY_RESULT_BACKEND:-redis://redis:6379/2}
+      JWT_SECRET: ${JWT_SECRET:-}
+      REGISTRATION_MODE: ${REGISTRATION_MODE:-invite_only}
+      INVITE_CODES: ${INVITE_CODES:-}
+      AI_PROVIDER: ${AI_PROVIDER:-deepseek}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-4.1-mini}
+      DEEPSEEK_API_KEY: ${DEEPSEEK_API_KEY:-}
+      DEEPSEEK_BASE_URL: ${DEEPSEEK_BASE_URL:-https://api.deepseek.com}
+      DEEPSEEK_MODEL: ${DEEPSEEK_MODEL:-deepseek-chat}
+      VISION_PROVIDER: ${VISION_PROVIDER:-none}
+      VISION_MODEL: ${VISION_MODEL:-}
+      PAYMENT_PROVIDER: ${PAYMENT_PROVIDER:-wechat}
+      WECHAT_MCH_ID: ${WECHAT_MCH_ID:-}
+      WECHAT_APP_ID: ${WECHAT_APP_ID:-}
+      WECHAT_API_V3_KEY: ${WECHAT_API_V3_KEY:-}
+      WECHAT_MCH_CERT_SERIAL_NO: ${WECHAT_MCH_CERT_SERIAL_NO:-}
+      WECHAT_PRIVATE_KEY_PATH: ${WECHAT_PRIVATE_KEY_PATH:-}
+      WECHAT_NOTIFY_URL: ${WECHAT_NOTIFY_URL:-}
+      WECHAT_PLATFORM_PUBLIC_KEY_PATH: ${WECHAT_PLATFORM_PUBLIC_KEY_PATH:-}
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --proxy-headers --forwarded-allow-ips="*"
+    ports:
+      - "127.0.0.1:${API_PORT:-8000}:8000"
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-douhuo_ai}
+      POSTGRES_USER: ${POSTGRES_USER:-douhuo}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-douhuo} -d ${POSTGRES_DB:-douhuo_ai}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    volumes:
+      - redis_data:/data
+    command: redis-server --appendonly yes
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  worker:
+    build:
+      context: ./apps/api
+    env_file:
+      - path: prod.env
+        required: false
+    environment:
+      APP_ENV: ${APP_ENV:-production}
+      ENV: ${ENV:-production}
+      FRONTEND_ORIGIN: ${FRONTEND_ORIGIN:-}
+      DATABASE_URL: ${DATABASE_URL:-}
+      REDIS_URL: ${REDIS_URL:-}
+      CELERY_BROKER_URL: ${CELERY_BROKER_URL:-redis://redis:6379/1}
+      CELERY_RESULT_BACKEND: ${CELERY_RESULT_BACKEND:-redis://redis:6379/2}
+      JWT_SECRET: ${JWT_SECRET:-}
+      REGISTRATION_MODE: ${REGISTRATION_MODE:-invite_only}
+      INVITE_CODES: ${INVITE_CODES:-}
+      AI_PROVIDER: ${AI_PROVIDER:-deepseek}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-4.1-mini}
+      DEEPSEEK_API_KEY: ${DEEPSEEK_API_KEY:-}
+      DEEPSEEK_BASE_URL: ${DEEPSEEK_BASE_URL:-https://api.deepseek.com}
+      DEEPSEEK_MODEL: ${DEEPSEEK_MODEL:-deepseek-chat}
+      VISION_PROVIDER: ${VISION_PROVIDER:-none}
+      VISION_MODEL: ${VISION_MODEL:-}
+      PAYMENT_PROVIDER: ${PAYMENT_PROVIDER:-wechat}
+      WECHAT_MCH_ID: ${WECHAT_MCH_ID:-}
+      WECHAT_APP_ID: ${WECHAT_APP_ID:-}
+      WECHAT_API_V3_KEY: ${WECHAT_API_V3_KEY:-}
+      WECHAT_MCH_CERT_SERIAL_NO: ${WECHAT_MCH_CERT_SERIAL_NO:-}
+      WECHAT_PRIVATE_KEY_PATH: ${WECHAT_PRIVATE_KEY_PATH:-}
+      WECHAT_NOTIFY_URL: ${WECHAT_NOTIFY_URL:-}
+      WECHAT_PLATFORM_PUBLIC_KEY_PATH: ${WECHAT_PLATFORM_PUBLIC_KEY_PATH:-}
+    command: celery -A app.worker.celery_app worker --loglevel=info
+    restart: unless-stopped
+    depends_on:
+      redis:
+        condition: service_healthy
+      api:
+        condition: service_started
+
+volumes:
+  postgres_data:
+  redis_data:

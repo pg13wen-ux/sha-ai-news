@@ -1,0 +1,77 @@
+{
+  "currentPlan": {
+    "name": "Pro",
+    "price": "¥299/月",
+    "expiresAt": "2026-06-30",
+    "status": "正常",
+    "aiQuota": { "used": 860, "total": 2000 },
+    "batchQuota": { "used": 45, "total": 100 },
+    "storage": { "used": 3.2, "total": 10, "unit": "GB" }
+  },
+  "usageStats": [
+    { "label": "本月生成内容次数", "used": 860, "total": 2000 },
+    { "label": "爆款拆解次数", "used": 76, "total": 200 },
+    { "label": "AI仿写次数", "used": 128, "total": 500 },
+    { "label": "搭配方案次数", "used": 54, "total": 300 },
+    { "label": "批量任务次数", "used": 45, "total": 100 }
+  ],
+  "plans": [
+    {
+      "name": "Starter",
+      "price": "¥99/月",
+      "audience": "适合个人达人",
+      "current": false,
+      "features": ["每月 300 次 AI生成", "20 次爆款拆解", "10 个批量任务", "1GB 素材库"]
+    },
+    {
+      "name": "Pro",
+      "price": "¥299/月",
+      "audience": "适合高频达人/小团队",
+      "current": true,
+      "features": ["每月 2000 次 AI生成", "200 次爆款拆解", "100 个批量任务", "10GB 素材库", "服饰搭配助手"]
+    },
+    {
+      "name": "Team",
+      "price": "¥999/月",
+      "audience": "适合矩阵号/工作室",
+      "current": false,
+      "features": ["每月 10000 次 AI生成", "1000 次爆款拆解", "500 个批量任务", "100GB 素材库", "多成员协作", "优先支持"]
+    }
+  ],
+  "quotaDetails": [
+    { "label": "AI生成额度", "used": 860, "total": 2000, "unit": "次" },
+    { "label": "爆款拆解额度", "used": 76, "total": 200, "unit": "次" },
+    { "label": "批量任务额度", "used": 45, "total": 100, "unit": "个" },
+    { "label": "素材库容量", "used": 3.2, "total": 10, "unit": "GB" }
+  ],
+  "invoices": [
+    { "date": "2026-05-01", "plan": "Pro", "amount": "¥299", "status": "已支付", "invoiceStatus": "已开票" },
+    { "date": "2026-04-01", "plan": "Pro", "amount": "¥299", "status": "已支付", "invoiceStatus": "已开票" },
+    { "date": "2026-03-01", "plan": "Pro", "amount": "¥299", "status": "已支付", "invoiceStatus": "待开票" },
+    { "date": "2026-02-01", "plan": "Starter", "amount": "¥99", "status": "已支付", "invoiceStatus": "无需发票" },
+    { "date": "2026-01-01", "plan": "Starter", "amount": "¥99", "status": "已支付", "invoiceStatus": "无需发票" },
+    { "date": "2025-12-01", "plan": "Starter", "amount": "¥99", "status": "已支付", "invoiceStatus": "已开票" }
+  ],
+  "faq": [
+    {
+      "question": "额度用完怎么办",
+      "answer": "MVP 阶段只展示 mock 额度。正式版本可支持升级套餐或购买额外额度包。"
+    },
+    {
+      "question": "是否支持取消订阅",
+      "answer": "支持。取消后当前周期仍可继续使用，到期后不再自动续费。"
+    },
+    {
+      "question": "是否支持团队账号",
+      "answer": "Team 套餐会支持多成员协作、权限管理和团队素材共享。"
+    },
+    {
+      "question": "是否支持开发票",
+      "answer": "支持企业抬头发票。当前页面为 mock，不会提交真实开票申请。"
+    },
+    {
+      "question": "是否接真实抖音数据",
+      "answer": "当前 MVP 不接真实抖音 API，所有指标和账单均为 mock 数据。"
+    }
+  ]
+}

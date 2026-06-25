@@ -1,0 +1,25 @@
+所在位置 行:3 字符: 136
++ ... le($matches[1].Trim(), $matches[2].Trim().Trim('').Trim('), 'Process' ...
++                                                                  ~
+方法调用中缺少“)”。
+所在位置 行:3 字符: 136
++ ... $matches[1].Trim(), $matches[2].Trim().Trim('').Trim('), 'Process') }
++                                                               ~~~~~~~~~~~
+表达式或语句中包含意外的标记“Process') }
+}
+$env:DATABASE_URL='sqlite:///D:/codex”。
+所在位置 行:5 字符: 67
++ $env:DATABASE_URL='sqlite:///D:/codex ai带货/apps/api/local_trial.db'
++                                                                   ~
+字符串缺少终止符: '。
+所在位置 行:3 字符: 38
++  if ($_ -match '^\s*([^#=]+)=(.*)$') { [Environment]::SetEnvironmentV ...
++                                      ~
+语句块或类型定义中缺少右“}”。
+所在位置 行:2 字符: 75
++ ... ntent -Encoding UTF8 'D:\codex ai带货\deepseek1.env' | ForEach-Object {
++                                                                         ~
+语句块或类型定义中缺少右“}”。
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingEndParenthesisInMethodCall
+ 

@@ -1,0 +1,98 @@
+[
+  {
+    "href": "/dashboard",
+    "label": "工作台",
+    "title": "工作台",
+    "description": "查看抖货AI工作台概览，后续会展示核心经营指标与任务提醒。"
+  },
+  {
+    "href": "/ai-hub",
+    "label": "AI中枢",
+    "title": "AI运营中枢",
+    "description": "用一句话规划选品、内容、仿写和投放准备。"
+  },
+  {
+    "href": "/product-research",
+    "label": "选品中心",
+    "title": "选品中心",
+    "description": "这里将承载服饰优先的商品筛选、选品分析和 AI 推荐理由。"
+  },
+  {
+    "href": "/monitor",
+    "label": "抖音监控",
+    "title": "抖音数据监控",
+    "description": "追踪达人热度、爆款商品、采集趋势和异常状态。"
+  },
+  {
+    "href": "/content-factory",
+    "label": "内容工厂",
+    "title": "内容工厂",
+    "description": "生成图文带货文案、短视频脚本和批量内容任务。"
+  },
+  {
+    "href": "/prompt-engine",
+    "label": "AI提示词",
+    "title": "AI提示词",
+    "description": "生成和反推适合抖音图文带货的视觉提示词。"
+  },
+  {
+    "href": "/feedback-lab",
+    "label": "自测反馈",
+    "title": "自测反馈",
+    "description": "记录本地试用中的输出质量评分、问题类型和改进建议。"
+  },
+  {
+    "href": "/help",
+    "label": "使用指南",
+    "title": "使用指南",
+    "description": "帮助内测用户快速了解抖货AI的使用流程、注意事项和常见问题。"
+  },
+  {
+    "href": "/viral-analysis",
+    "label": "爆款拆解",
+    "title": "爆款拆解",
+    "description": "沉淀爆款内容结构、卖点表达和可复用创作模板。"
+  },
+  {
+    "href": "/rewrite",
+    "label": "AI仿写",
+    "title": "AI仿写",
+    "description": "支持参考文案解析、风格选择和多版本改写。"
+  },
+  {
+    "href": "/outfit-assistant",
+    "label": "搭配助手",
+    "title": "搭配助手",
+    "description": "提供男装、女装的穿搭建议和场景化搭配方案。"
+  },
+  {
+    "href": "/assets",
+    "label": "素材库",
+    "title": "素材库",
+    "description": "管理商品素材、脚本文案、图片和可复用内容资产。"
+  },
+  {
+    "href": "/batch-tasks",
+    "label": "批量任务",
+    "title": "批量任务",
+    "description": "展示批量生成、批量拆解和异步任务进度。"
+  },
+  {
+    "href": "/billing",
+    "label": "会员中心",
+    "title": "会员中心",
+    "description": "展示套餐权益、AI 额度和会员状态，MVP 阶段使用 mock 支付闭环。"
+  },
+  {
+    "href": "/analytics",
+    "label": "数据看板",
+    "title": "数据看板",
+    "description": "查看当前账号最近 7 天的页面访问、AI 生成、素材保存和订单事件。"
+  },
+  {
+    "href": "/settings",
+    "label": "设置",
+    "title": "设置",
+    "description": "放置账号偏好、团队配置和系统参数。"
+  }
+]

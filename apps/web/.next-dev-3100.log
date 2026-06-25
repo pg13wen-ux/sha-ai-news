@@ -1,0 +1,63 @@
+  ▲ Next.js 14.2.16
+  - Local:        http://localhost:3100
+  - Network:      http://0.0.0.0:3100
+
+ ✓ Starting...
+ ✓ Ready in 2.4s
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 1270ms (552 modules)
+ GET /dashboard 200 in 1586ms
+ ○ Compiling /products ...
+ ✓ Compiled /products in 1290ms (579 modules)
+ GET /products 200 in 1515ms
+ ✓ Compiled /content-factory in 438ms (610 modules)
+ GET /content-factory 200 in 626ms
+ ✓ Compiled /viral-analysis in 344ms (635 modules)
+ GET /viral-analysis 200 in 465ms
+ ✓ Compiled /rewrite in 281ms (648 modules)
+ GET /rewrite 200 in 396ms
+ ✓ Compiled /outfit-assistant in 311ms (659 modules)
+ GET /outfit-assistant 200 in 400ms
+ ✓ Compiled /assets in 303ms (678 modules)
+ GET /assets 200 in 439ms
+ ✓ Compiled /batch-tasks in 328ms (693 modules)
+ GET /batch-tasks 200 in 412ms
+ ✓ Compiled /billing in 499ms (710 modules)
+ GET /billing 200 in 589ms
+ ○ Compiling /settings ...
+ ✓ Compiled /settings in 549ms (749 modules)
+ GET /settings 200 in 641ms
+ GET /settings 200 in 78ms
+ GET /dashboard 200 in 84ms
+ GET /products 200 in 78ms
+ GET /content-factory 200 in 76ms
+ GET /viral-analysis 200 in 75ms
+ GET /rewrite 200 in 52ms
+ GET /outfit-assistant 200 in 70ms
+ GET /assets 200 in 102ms
+ GET /batch-tasks 200 in 76ms
+ GET /billing 200 in 63ms
+ GET /settings 200 in 33ms
+ ✓ Compiled in 2.4s (653 modules)
+ ✓ Compiled /dashboard in 156ms (309 modules)
+ GET /dashboard 200 in 331ms
+ ✓ Compiled /products in 157ms (324 modules)
+ GET /products 200 in 312ms
+ ✓ Compiled /content-factory in 232ms (339 modules)
+ GET /content-factory 200 in 347ms
+ ○ Compiling /viral-analysis ...
+ ✓ Compiled /viral-analysis in 505ms (352 modules)
+ GET /viral-analysis 200 in 625ms
+ ✓ Compiled /rewrite in 289ms (360 modules)
+ GET /rewrite 200 in 415ms
+ ✓ Compiled /outfit-assistant in 166ms (367 modules)
+ GET /outfit-assistant 200 in 258ms
+ ✓ Compiled /assets in 182ms (378 modules)
+ GET /assets 200 in 299ms
+ ✓ Compiled /batch-tasks in 211ms (387 modules)
+ GET /batch-tasks 200 in 307ms
+ ✓ Compiled /billing in 221ms (397 modules)
+ GET /billing 200 in 334ms
+ GET /settings 200 in 76ms
+ GET /settings 200 in 81ms
+[?25h

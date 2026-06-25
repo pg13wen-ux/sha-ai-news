@@ -1,0 +1,4 @@
+INFO:     127.0.0.1:62956 - "POST /api/content/generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63483 - "POST /api/content/generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57381 - "OPTIONS /api/content/generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57381 - "POST /api/content/generate HTTP/1.1" 200 OK
